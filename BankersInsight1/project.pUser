@@ -1,0 +1,49 @@
+{
+  "WorkspaceSettings": [
+    {
+      "Name": "AutomationDesigner",
+      "DesignerFileName": "Automation1.pAutomation",
+      "SaveDesignerState": false,
+      "Settings": {
+        "X": 0.0,
+        "Y": 0.0,
+        "DocScale": 1.0
+      }
+    },
+    {
+      "Name": "Properties",
+      "DesignerFileName": "Automation1.pAutomation",
+      "SaveDesignerState": true,
+      "Settings": {
+        "StandardView": true,
+        "EnableGrouping": false
+      }
+    },
+    {
+      "Name": "Designer",
+      "DesignerFileName": "Automation1.pAutomation",
+      "SaveDesignerState": true,
+      "Settings": {
+        "PropertyGrid": "Collapsed"
+      }
+    },
+    {
+      "Name": "Properties",
+      "DesignerFileName": "BankerInsight\\BankerInsight.pApplication",
+      "SaveDesignerState": true,
+      "Settings": {
+        "StandardView": true,
+        "EnableGrouping": false
+      }
+    },
+    {
+      "Name": "Designer",
+      "DesignerFileName": "BankerInsight\\BankerInsight.pApplication",
+      "SaveDesignerState": true,
+      "Settings": {
+        "PropertyGrid": "Collapsed"
+      }
+    }
+  ],
+  "ActiveDesignerFileName": "Automation1.pAutomation"
+}

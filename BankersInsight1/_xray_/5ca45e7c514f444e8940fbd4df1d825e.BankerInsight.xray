@@ -1,0 +1,13 @@
+{
+  "$type": "XrayMaster",
+  "XrayIdentifier": "BankerInsight.exe",
+  "XrayShortIdentifier": "BankerInsight",
+  "XrayGuid": "5ca45e7c514f444e8940fbd4df1d825e",
+  "AdapterChecksums": {
+    "$type": "Dictionary",
+    "WindowsAdapter-8DE813E867243E3": "967CE4D8D232F679EAB894E12886CBD4FC866DF4CFDE722A0A0485F149293B57"
+  },
+  "ConfigurationFile": "_xray_\\5ca45e7c514f444e8940fbd4df1d825e.xrayConfig",
+  "ObjectIdentificationDatabaseFile": "_xray_\\5ca45e7c514f444e8940fbd4df1d825e.xrayDb.gz",
+  "TypeAttributeDictionaryFile": "_xray_\\5ca45e7c514f444e8940fbd4df1d825e.xrayTad"
+}
